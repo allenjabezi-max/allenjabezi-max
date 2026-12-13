@@ -1,21 +1,14 @@
-<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 <div align ="center">
   
 ## < Hi there /> 
-
-
 <a href="https://github.com/allenjabezi-max/Jarvis-bot"><img src="https://img.shields.io/badge/GITHUB-allenjabezi--max-e6007e?style=for-the-badge&logo=github&logoColor=white&labelColor=444" alt="GitHub"></a>
 <a href="https://instagram.com/yb_lasty"><img src="https://img.shields.io/badge/INSTAGRAM-@yb__lasty-7f5af0?style=for-the-badge&logo=instagram&logoColor=white&labelColor=444" alt="Instagram"></a>
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=44&pause=1500&color=E6007E&center=true&vCenter=true&width=600&height=90&lines=Welcome;to+my+corner+of+GitHub" alt="Welcome">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
-
-
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
 <table>
 <tr>
@@ -34,9 +27,9 @@
 </td>
 </tr>
 </table>
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
-
+<img align='right' src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaW9rbWltMTVpZGxyb29jbmNqd29wcXNwdHhpN2VrNGJyNzM4ejY2NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Hnz8Eo11MeuG9hZWYa/giphy.gif" width="250">
 
 
 ### 🦋 MY PHILOSOPHY :
@@ -52,36 +45,30 @@
 ❖ Voice input, desktop automation, friendly characters
 
 ❖ If I build it, I test it
-<div align ="right">
-<img align='right' src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmUzdjVqaWRtNmNqcnU1Ym55dGw5d2phdTVic2xvOTR1eGkzeGhrYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rhZr8u3cvxe0ksf1ej/giphy.gif" width="250"></div>
+
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
 </div>
 
+### 🦋 TECH ARSENAL :
 
-
-
-
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
-
-<h3 align="center">🦋 TECH ARSENAL :</h3>
-
-<!-- EDIT: add or remove icons in the i= list. Names: https://skillicons.dev -->
-<table align="center">
+<table align="center" width=300>
 <tr>
 <td align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,vscode&perline=3" alt="Tech icons">
+  <img src="https://skillicons.dev/icons?i=python,,blender,,bash,,cpp,,cmake,,js,,html,,css,,git,,vscode,,ubuntu&perline=3" alt="Tech icons">
 </td>
 <td align="center">
-  <img src="https://skillicons.dev/icons?i=github&perline=1" width="150" alt="GitHub">
+  <img src="https://skillicons.dev/icons?i=linux&perline=1" width="150" alt="GitHub">
 </td>
+  <td>
+     <img src="https://skillicons.dev/icons?i=docker,,figma,,git,,gitlab,,htmx,,kotlin,,matlab,,nodejs,,windows,,github,,ts&perline=3" alt="Tech icons">
+  </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
-<h3 align="center">🚀 FEATURED PROJECT :</h3>
+<h3 align="center"> FEATURED PROJECT :</h3>
 
 <div align="center">
 
@@ -94,19 +81,30 @@
 <img src="https://github-readme-stats.vercel.app/api?username=allenjabezi-max&show_icons=true&theme=radical&hide_border=true" height="165" alt="Stats">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=allenjabezi-max&layout=compact&theme=radical&hide_border=true" height="165" alt="Languages">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/allenjabezi-max/allenjabezi-max/main/assets/divider.gif" width="100%" alt="">
 
-<h3>🎧 Playlist_of_the_day 🎧</h3>
 
-<img src="https://raw.githubusercontent.com/allenjabezi-max/allenjabezi-max/main/assets/equalizer.gif" width="240" alt="Music equalizer">
+### 🎼⅊laylist_of_the_day🎼
 
-<!-- EDIT: paste a Spotify card or link here if you like -->
+<div align="center">
+  <img src="https://github.com/fnky/fnky/raw/fnky/img/fan-1.gif" alt="Fan">
+</div>
 
-<img src="https://raw.githubusercontent.com/allenjabezi-max/allenjabezi-max/main/assets/divider.gif" width="100%" alt="">
+[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31yevpuqsmwyagwp4hrwgnqtpdta&cover_image=true&theme=novatorem&bar_color=53b14f)](https://open.spotify.com/)
+
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="snake animation" />
+</p>
+
+
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+
+
 
 <img src="https://raw.githubusercontent.com/allenjabezi-max/allenjabezi-max/main/assets/i-code.gif" width="500" alt="I code">
 
