@@ -29,7 +29,7 @@
 </table>
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
-<img align='right' src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaW9rbWltMTVpZGxyb29jbmNqd29wcXNwdHhpN2VrNGJyNzM4ejY2NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Hnz8Eo11MeuG9hZWYa/giphy.gif" width="250">
+<img align='right' src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2EyMjNwb3VtaDg2a3VtZ3prenByNzJ1bzJ2MGJpdWZrZHF5dzQybCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3oEdv9IGf7BXTXmJkk/giphy.gif" width="250">
 
 
 ### 🦋 MY PHILOSOPHY :
