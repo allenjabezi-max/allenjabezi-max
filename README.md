@@ -1,22 +1,12 @@
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+<div align ="center">
+  
 ## < Hi there /> 
 
-<!--
-**allenjabezi-max/allenjabezi-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<!-- EDIT: swap the badge links for your own, or delete the ones you don't use -->
 <a href="https://github.com/allenjabezi-max/Jarvis-bot"><img src="https://img.shields.io/badge/GITHUB-allenjabezi--max-e6007e?style=for-the-badge&logo=github&logoColor=white&labelColor=444" alt="GitHub"></a>
 <a href="https://instagram.com/yb_lasty"><img src="https://img.shields.io/badge/INSTAGRAM-@yb__lasty-7f5af0?style=for-the-badge&logo=instagram&logoColor=white&labelColor=444" alt="Instagram"></a>
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
 
@@ -24,7 +14,7 @@ Here are some ideas to get you started:
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
 
-</div>
+
 
 <table>
 <tr>
@@ -46,13 +36,11 @@ Here are some ideas to get you started:
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
 
-<table>
-<tr>
-<td>
 
-<h3 align="center">🦋 MY PHILOSOPHY :</h3>
 
-<!-- EDIT: rewrite these lines in your own voice -->
+### 🦋 MY PHILOSOPHY :
+
+<div align ="left">
 
 ❖ Build things that feel alive: they listen, talk back and get things done
 
@@ -64,15 +52,15 @@ Here are some ideas to get you started:
 
 ❖ If I build it, I test it
 
-</td>
-<td width="260" align="center">
+<img align='right' src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmUzdjVqaWRtNmNqcnU1Ym55dGw5d2phdTVic2xvOTR1eGkzeGhrYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rhZr8u3cvxe0ksf1ej/giphy.gif" width="250">
+<a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
-<!-- EDIT: paste any image or GIF link here, e.g. <img src="YOUR_GIF_URL" width="240"> -->
-<img src="https://github-profile-trophy.vercel.app/?username=allenjabezi-max&theme=onedark&column=1&margin-h=10&no-bg=true&no-frame=true" width="150" alt="Trophies">
+</div>
 
-</td>
-</tr>
-</table>
+
+
+
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3" width="100%" alt="">
 
@@ -138,6 +126,7 @@ Here are some ideas to get you started:
 <img src="https://raw.githubusercontent.com/allenjabezi-max/allenjabezi-max/main/assets/divider.gif" width="100%" alt="">
 
 <h3>📫 LET’S CONNECT</h3>
+</div>
 
 <!-- EDIT: check your exact LinkedIn address (open your LinkedIn profile and copy the link) -->
 [![Email](https://img.shields.io/badge/Email-e6007e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:allenjabezi@gmail.com)
