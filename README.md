@@ -52,7 +52,7 @@
 ❖ Voice input, desktop automation, friendly characters
 
 ❖ If I build it, I test it
-<div align ="center">
+<div align ="right">
 <img align='right' src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmUzdjVqaWRtNmNqcnU1Ym55dGw5d2phdTVic2xvOTR1eGkzeGhrYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/rhZr8u3cvxe0ksf1ej/giphy.gif" width="250"></div>
 <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
 
